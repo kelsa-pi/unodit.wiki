@@ -1,3 +1,38 @@
+###Provides a simple dialog boxes for scripts
+
+    python3 ./unodit.py -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
+                        -a 'Test_dialogs'
+                        -m 'dialogs_create'
+                        
+Available options for parameter `-m`: `'dialogs_create'`, `'dialogs_files'`, `'dialogs_oxt'`, `'dialogs_all'`
+
+|Parameter|Description|Note|
+|---------|------------|----|
+|`'dialogs_create'`| create files|write your code in `src/Test_dialogs.py`|
+|`'dialogs_files'`|create script extension files|change `description.txt`, `title.txt` and `license.txt`|
+|`'dialogs_oxt'`|create script extension|extension file `Test_dialogs_Devel.oxt`|
+|`'dialogs_all'`|all in one - testing|dialogs_create + dialogs_files + dialogs_oxt|
+
+
+**Directory structure and parameters**
+
+    TestLib/
+            src/
+                Test_dialogs.py           dialogs_create
+                pythonpath/
+                    simple_dialogs.py    ---------------       
+            META-INF/
+                manifest.xml
+            description/
+                description.txt           dialogs_files
+                title.txt
+            registration/
+                license.txt
+            Addons.xcu
+            description.xml              --------------
+            Test_dialogs_Devel.oxt        dialogs_oxt
+
+
 ####Dialogs
 
 All dialogs are defined in `simple_dialogs.py`. In order to use dialog eg. `SelectBox` in your script `Test_dialogs.py` import it:
