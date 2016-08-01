@@ -18,7 +18,8 @@ Usage: SelectBox(message="Select one item", title="SelectBox", choices=['a','b',
 
 Return: a string, or `None`
 
-![SelectBox](resource/simpe_dialogs/SelectBox.png)
+![SelectBox](https://github.com/kelsa-pi/unodit/blob/master/resource/simpe_dialogs/SelectBox.png)
+
 
 #####OptionBox
 
@@ -26,21 +27,21 @@ Usage: OptionBox(message="Select multiple items", title="OptionBox", choices=['a
 
 Return: a tuple of selected items, or empty tuple
 
-![OptionBox](resource/simpe_dialogs/OptionBox.png)
+![OptionBox](https://github.com/kelsa-pi/unodit/blob/master/resource/simpe_dialogs/OptionBox.png)
 
 #####TextBox
 Usage: TextBox(message="Enter your input", title="TextBox", text="")
 
 Return: a string, or `None`
 
-![TextBox](resource/simpe_dialogs/TextBox.png)
+![TextBox](https://github.com/kelsa-pi/unodit/blob/master/resource/simpe_dialogs/TextBox.png)
 
 #####NumberBox
 Usage: NumberBox(message="Enter a number", title="NumberBox", default_value=0, min_=-10000, max_=10000, decimals=0)
 
 Return: an integer/float or `None`
 
-![NumberBox](resource/simpe_dialogs/NumberBox.png)
+![NumberBox](https://github.com/kelsa-pi/unodit/blob/master/resource/simpe_dialogs/NumberBox.png)
 
 
 #####DateBox
@@ -48,7 +49,7 @@ Usage: DateBox(message="Date of birth", title="BirthDay")
 
 Return: the selected date in format YYYYMMDD
 
-![DateBox](resource/simpe_dialogs/DateBox.png)
+![DateBox](https://github.com/kelsa-pi/unodit/blob/master/resource/simpe_dialogs/DateBox.png)
 
 #####FolderPathBox
 
@@ -56,7 +57,7 @@ Usage: FolderPathBox(title='Get directory path')
 
 Return: the path of a directory or an empty string
 
-![FolderPathBox](resource/simpe_dialogs/FolderPathBox.png)
+![FolderPathBox](https://github.com/kelsa-pi/unodit/blob/master/resource/simpe_dialogs/FolderPathBox.png)
 
 #####FilePathBox
 
@@ -64,13 +65,13 @@ Usage: FilePathBox(title='Get file path')
 
 Return: the path of a file or an empty string
 
-![FilePathBox](resource/simpe_dialogs/FilePathBox.png)
+![FilePathBox](https://github.com/kelsa-pi/unodit/blob/master/resource/simpe_dialogs/FilePathBox.png)
 
 #####MessageBox
 
 Usage: MessageBox(message="Message", title="MessageBox")
 
-![MessageBox](resource/simpe_dialogs/MessageBox.png)
+![MessageBox](https://github.com/kelsa-pi/unodit/blob/master/resource/simpe_dialogs/MessageBox.png)
 
 #####ActionBox
 
@@ -78,4 +79,4 @@ Usage: ActionBox(message="Message", title="ActionBox")
 
 Return: `OK` or `NO` or `Cancel`
 
-![ActionBox](resource/simpe_dialogs/ActionBox.png)
+![ActionBox](https://github.com/kelsa-pi/unodit/blob/master/resource/simpe_dialogs/ActionBox.png)
