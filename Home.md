@@ -1,3 +1,4 @@
+Welcome to the UNODIT wiki!
 
 [Simple dialog boxes for interaction with a user](https://github.com/kelsa-pi/unodit/wiki/Simple-dialog-boxes)
 
