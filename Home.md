@@ -3,7 +3,7 @@
 
 Create extension with dialog
 
-Embed dialog in ODF document
+[Embed dialog in ODF document](https://github.com/kelsa-pi/unodit/wiki/Embed-dialog-in-ODF-document)
 
 Create sidebar extension
 
