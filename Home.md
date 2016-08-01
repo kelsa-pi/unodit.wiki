@@ -7,7 +7,8 @@ Embed dialog in ODF document
 
 Create sidebar extension
 
-Connect to dialog
+[Connect to dialog](https://github.com/kelsa-pi/unodit/wiki/Connect-to-dialog)
+
 
 
 
