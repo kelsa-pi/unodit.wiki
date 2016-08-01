@@ -1,5 +1,9 @@
 Welcome to the UNODIT wiki!
 
+Before you start using `unodit`:
+a) create python project directory `TestLib` in `LIBREOFFICE_PATH/4/user/Scripts/python/`(replace `LIBREOFFICE_PATH` with actual path).
+b) install UNO object browser ([MRI](https://github.com/hanya/MRI/tree/master/files) or [Xray](http://berma.pagesperso-orange.fr/index2.html))
+
 [Simple dialog boxes for interaction with a user](https://github.com/kelsa-pi/unodit/wiki/Simple-dialog-boxes)
 
 [Create extension with dialog](https://github.com/kelsa-pi/unodit/wiki/Create-extension-with-dialog)
