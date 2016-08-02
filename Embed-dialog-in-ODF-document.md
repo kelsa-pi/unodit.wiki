@@ -4,6 +4,7 @@ Convert XDL file to python code and embed in LibreOffice document
 
 
 - Prepare
+    - create dialog in Dialog Editor
     - create project directory in `LIBREOFFICE_PATH/4/user/Scripts/python/`
     - place ODF document eg. `Text document.odt` in  project dir.(tested with `.odt`, `.ods`, `.odp` and `.odg`).
     - copy `config.ini` in project directory and edit section to customize behavior (optional)
