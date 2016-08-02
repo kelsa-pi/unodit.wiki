@@ -1,4 +1,4 @@
-Connect to dialog file `.xdl` with python code
+Connect to dialog file `.xdl` in python code
 
 ##Usage
 
