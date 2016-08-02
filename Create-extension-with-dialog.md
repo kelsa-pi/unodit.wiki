@@ -8,6 +8,7 @@ Convert dialog file `.xdl` to python code and create extension
     - copy `config.ini` in project directory and edit section to customize behavior (optional)
 - Write code
     - run `unodit` with parameter `script_convert`
+      
       use parameter `-f` to set the path to **any** local directory with `xdl` file
       
               python3 ./unodit.py -f 'LIBREOFFICE_PATH/4/user/basic/DialogLib/Default.xdl'
