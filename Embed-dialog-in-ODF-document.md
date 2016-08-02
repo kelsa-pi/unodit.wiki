@@ -1,4 +1,4 @@
-Convert XDL file to python code and embed in LibreOffice document
+Convert dialog file `.xdl`to python code and embed in LibreOffice document
 
 ##Usage
 
