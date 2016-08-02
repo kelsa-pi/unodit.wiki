@@ -1,20 +1,38 @@
-###Provides a simple dialog boxes for scripts
+##Usage
 
-    python3 ./unodit.py -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
-                        -a 'Test_dialogs'
-                        -m 'dialogs_create'
+- Prepare
+    - create project directory in `LIBREOFFICE_PATH/4/user/Scripts/python/`
+    - copy `config.ini` in project directory and edit section to customize behavior (optional)
+- Write code
+    - run `unodit` with parameter `dialogs_create`
+    
+            python3 ./unodit.py -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
+                                -a 'Test_dialogs'
+                                -m 'dialogs_create'
                         
+    - write your code in generated file `Test_dialogs.py` 
+- Prepare extension files
+    - run `unodit` with parameter `dialogs_files`
+        
+            python3 ./unodit.py -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
+                                -a 'Test_dialogs'
+                                -m 'dialogs_files'
+ 
+    - change `description.txt`, `title.txt` and `license.txt` (optional)
+- Create extension
+    - run `unodit` with parameter `dialogs_oxt`
+            
+            python3 ./unodit.py -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
+                                -a 'Test_dialogs'
+                                -m 'dialogs_oxt'
+ 
+    - install extension `Test_dialogs_Devel.oxt`
+
+                       
 Available options for parameter `-m`: `'dialogs_create'`, `'dialogs_files'`, `'dialogs_oxt'`, `'dialogs_all'`
+`'dialogs_all'` = all in one, use for testing
 
-|Parameter|Description|Note|
-|---------|------------|----|
-|`'dialogs_create'`| create files|write your code in `src/Test_dialogs.py`|
-|`'dialogs_files'`|create script extension files|change `description.txt`, `title.txt` and `license.txt`|
-|`'dialogs_oxt'`|create script extension|extension file `Test_dialogs_Devel.oxt`|
-|`'dialogs_all'`|all in one - testing|dialogs_create + dialogs_files + dialogs_oxt|
-
-
-**Directory structure and parameters**
+##Directory structure and parameters
 
     TestLib/
             src/
@@ -33,7 +51,7 @@ Available options for parameter `-m`: `'dialogs_create'`, `'dialogs_files'`, `'d
             Test_dialogs_Devel.oxt        dialogs_oxt
 
 
-####Dialogs
+##Dialogs
 
 All dialogs are defined in `simple_dialogs.py`. In order to use dialog eg. `SelectBox` in your script `Test_dialogs.py` import it:
 
