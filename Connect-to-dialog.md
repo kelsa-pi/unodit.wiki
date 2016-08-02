@@ -3,8 +3,8 @@ Connect to dialog file `.xdl` with python code
 ##Usage
 
 - Prepare
-    - create project directory in `LIBREOFFICE_PATH/4/user/Scripts/python/`
     - create dialog `Default.xdl` in dialog project `DialogLib` in My Macros (`Tools - Macros - Organize Dialogs - Dialogs - My Dialogs`)
+    - create project directory in `LIBREOFFICE_PATH/4/user/Scripts/python/`
     - copy `config.ini` in project directory and edit section to customize behavior (optional)
 
 - Write code
