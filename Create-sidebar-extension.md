@@ -6,7 +6,8 @@ Convert dialogs in sidebar (work in progress)
     - create dialog in Dialog Editor
     - create project directory in `LIBREOFFICE_PATH/4/user/Scripts/python/`
     - copy `config.ini` in project directory and edit section to customize behavior
-    - for each created dialog in `config.ini` set path to `xdl` file
+      
+      for each created dialog in `config.ini` set path to `xdl` file
     
             [panel1]
             ...
