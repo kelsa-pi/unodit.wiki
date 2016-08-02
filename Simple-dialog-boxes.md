@@ -1,3 +1,11 @@
+Provides a simple dialog boxes for interaction with a user:
+    - make choices (SelectBox, OptionBox) 
+    - enter new data (TextBox, NumberBox, DateBox) 
+    - get paths (FolderPathBox, FilePathBox)
+    - show information (MessageBox)
+    - make a decision (ActionBox)
+In script interactions are invoked by simple function calls.
+
 ##Usage
 
 - Prepare
