@@ -1,4 +1,4 @@
-Convert dialogs in sidebar (work in progress)
+Convert dialog file `.xdl` to python code and create sidebar extension (work in progress) 
 
 ##Usage
 
