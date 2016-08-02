@@ -25,9 +25,9 @@ Convert dialog file `.xdl`to python code and embed in LibreOffice document
     - run `unodit` with parameter `embed_pack`
     
             python3 ./unodit.py -f 'LIBREOFFICE_PATH/4/user/basic/DialogLib/Default.xdl'
-                            -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
-                            -a 'Test_embed'
-                            -m 'embed_convert'
+                                -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
+                                -a 'Test_embed'
+                                -m 'embed_convert'
                         
 Available options for parameter `-m`: `'embed_convert'`, `'embed_pack'`, `'embed_all'`
 `'embed_all'` = all in one, use for testing
