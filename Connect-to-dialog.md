@@ -10,10 +10,10 @@ Connect to dialog file `.xdl` in python code
 - Write code
     - run `unodit` with parameter `connect`
     
-            python3 ./unodit.py -f 'LIBREOFFICE_PATH/4/user/basic/DialogLib/Default.xdl'
-                                -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib''
+            python3 ./unodit.py -m 'connect'
+                                -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
+                                -f 'LIBREOFFICE_PATH/4/user/basic/DialogLib/Default.xdl'
                                 -a 'Test_connect'
-                                -m 'connect'
                         
     - write your code in generated file `Test_connect.py`
 
