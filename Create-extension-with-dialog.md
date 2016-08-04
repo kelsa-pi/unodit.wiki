@@ -36,7 +36,7 @@ Convert dialog file `.xdl` to python code and create extension
                                   -a 'Test_convert'
                                   
     - install extension `Test_convert_Devel.oxt`
-    - start extension with menu-item in `Tools - AddOns` menu
+    - start extension with `Tools - AddOns - Test_convert`
                   
 Available options for parameter -m: `'script_convert'` , `'script_files'` , `'script_oxt'` , `'script_all'`
 `'script_all'` = all in one, use for testing
