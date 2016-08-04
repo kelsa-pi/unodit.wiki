@@ -16,25 +16,27 @@ In script interactions are invoked by simple function calls.
 - Write code
     - run `unodit` with parameter `dialogs_create`
     
-            python3 ./unodit.py -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
+            python3 ./unodit.py -m 'dialogs_create'
+                                -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
                                 -a 'Test_dialogs'
-                                -m 'dialogs_create'
+                                
                         
     - write your code in generated file `Test_dialogs.py` 
 - Prepare extension files
     - run `unodit` with parameter `dialogs_files`
         
-            python3 ./unodit.py -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
+            python3 ./unodit.py -m 'dialogs_files'
+                                -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
                                 -a 'Test_dialogs'
-                                -m 'dialogs_files'
+                                
  
     - change `description.txt`, `title.txt` and `license.txt` (optional)
 - Create extension
     - run `unodit` with parameter `dialogs_oxt`
             
-            python3 ./unodit.py -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
-                                -a 'Test_dialogs'
-                                -m 'dialogs_oxt'
+            python3 ./unodit.py -m 'dialogs_oxt'
+                                -d 'LIBREOFFICE_PATH/4/user/Scripts/python/TestLib'
+                                -a 'Test_dialogs'                               
  
     - install extension `Test_dialogs_Devel.oxt`
 
