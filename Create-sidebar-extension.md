@@ -1,4 +1,4 @@
-Convert dialog file `.xdl` to python code and create sidebar extension vg 
+Convert dialog file `.xdl` to python code and create sidebar extension 
 
 ##Usage
 
