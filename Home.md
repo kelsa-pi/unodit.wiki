@@ -1,6 +1,10 @@
 Welcome to the UNODIT wiki!
 
-Before start a) create python project directory eg. `TestLib` in `LIBREOFFICE_PATH/4/user/Scripts/python/`(replace `LIBREOFFICE_PATH` with actual path) and b) install UNO object browser ([MRI](https://github.com/hanya/MRI/tree/master/files) or [Xray](http://berma.pagesperso-orange.fr/index2.html))
+Before start:
+
+a) create python project directory eg. `TestLib` in `LIBREOFFICE_PATH/4/user/Scripts/python/`(replace `LIBREOFFICE_PATH` with actual path) and 
+
+b) install UNO object browser ([MRI](https://github.com/hanya/MRI/tree/master/files) or [Xray](http://berma.pagesperso-orange.fr/index2.html))
 
 **For further information and details**
 
