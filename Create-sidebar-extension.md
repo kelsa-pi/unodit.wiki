@@ -1,6 +1,6 @@
 Convert dialog file `.xdl` to python code and create sidebar extension 
 
-##Usage
+## Usage
 
 - Prepare
     - create dialog in Dialog Editor
@@ -54,7 +54,7 @@ Convert dialog file `.xdl` to python code and create sidebar extension
 Available options for parameter `-m`: `'sidebar_convert'`, `'sidebar_files'`, `'sidebar_oxt'`, `'sidebar_all'`
 `'sidebar_all'` = all in one, use for testing
 
-##Directory structure and parameters
+## Directory structure and parameters
 
     TestLib/
             src/  

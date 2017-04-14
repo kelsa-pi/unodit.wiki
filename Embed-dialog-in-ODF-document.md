@@ -1,6 +1,6 @@
 Convert dialog file `.xdl`to python code and embed in LibreOffice document
 
-##Usage
+## Usage
 
 
 - Prepare
@@ -34,7 +34,7 @@ Convert dialog file `.xdl`to python code and embed in LibreOffice document
 Available options for parameter `-m`: `'embed_convert'`, `'embed_pack'`, `'embed_all'`
 `'embed_all'` = all in one, use for testing
 
-##Directory structure and parameters
+## Directory structure and parameters
 
     TestLib/
             Text document.odt

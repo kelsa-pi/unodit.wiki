@@ -1,6 +1,6 @@
 Convert dialog file `.xdl` to python code and create extension
 
-##Usage
+## Usage
 
 - Prepare
     - create dialog in Dialog Editor
@@ -41,7 +41,7 @@ Convert dialog file `.xdl` to python code and create extension
 Available options for parameter -m: `'script_convert'` , `'script_files'` , `'script_oxt'` , `'script_all'`
 `'script_all'` = all in one, use for testing
 
-##Directory structure and parameters
+## Directory structure and parameters
 
     TestLib/
             src/

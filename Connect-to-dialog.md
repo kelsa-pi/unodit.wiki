@@ -1,6 +1,6 @@
 Connect to dialog file `.xdl` in python code
 
-##Usage
+## Usage
 
 - Prepare
     - create dialog `Default.xdl` in dialog project `DialogLib` in My Macros (`Tools - Macros - Organize Dialogs - Dialogs - My Dialogs`)
@@ -20,7 +20,7 @@ Connect to dialog file `.xdl` in python code
 Available options for parameter `-m`: `'connect'`.
 
 
-##Directory structure
+## Directory structure
 
     TestLib/
             src/
