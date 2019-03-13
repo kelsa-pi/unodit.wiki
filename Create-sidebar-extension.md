@@ -4,19 +4,32 @@ Convert dialog file `.xdl` to python code and create sidebar extension
 
 - Prepare
     - create dialog in Dialog Editor
+    - create option dialog in Dialog Editor (optional)
     - create project directory in `LIBREOFFICE_PATH/4/user/Scripts/python/`
     - copy `config.ini` in project directory and edit section to customize behavior,
       
-      for each created dialog in `config.ini` set path to `xdl` file (mandatory)
+      for each created dialog in `config.ini` set path to `xdl` file (mandatory) 
     
             [panel1]
             ...
             xdl_ui = /path/to/my/Dialog1.xdl
+            ...
+            
             
             [panel2]
             ...
             xdl_ui = /path/to/my/Dialog2.xdl
             ...
+       
+       if you have option dialog (optional) for sidebar panel, set name and path
+            
+            [panel1]
+            ...
+            xdl_ui = /path/to/my/Dialog1.xdl
+            ...
+            option_name = "Option 1 Dialog"
+            xdl_option_ui = /path/to/Dialog1_Option.xdl
+            
     
 - Write code
     - run `unodit` with parameter `sidebar_convert`
